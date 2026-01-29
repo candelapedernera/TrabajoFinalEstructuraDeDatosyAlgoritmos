@@ -1,0 +1,153 @@
+# depslib dependency file v1.0
+1684677590 source:e:\users\agustina\desktop\eda2023\p3-grupo4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	"RS.h"
+	"RAC.h"
+	"RAL.h"
+	"vehiculo.h"
+
+1684675746 e:\users\agustina\desktop\eda2023\p3-grupo4\rs.h
+	"vehiculo.h"
+
+1684677590 e:\users\agustina\desktop\eda2023\p3-grupo4\vehiculo.h
+
+1684524610 e:\users\agustina\desktop\eda2023\p3-grupo4\rac.h
+
+1684677373 e:\users\agustina\desktop\eda2023\p3-grupo4\ral.h
+
+1685188834 source:c:\users\cande\downloads\p3-grupo4-20230521t142738z-001\p3-grupo4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	"RS.h"
+	"RAC.h"
+	"RAL.h"
+	"vehiculo.h"
+
+1684679412 c:\users\cande\downloads\p3-grupo4-20230521t142738z-001\p3-grupo4\rs.h
+	"vehiculo.h"
+
+1684679418 c:\users\cande\downloads\p3-grupo4-20230521t142738z-001\p3-grupo4\vehiculo.h
+
+1685138163 c:\users\cande\downloads\p3-grupo4-20230521t142738z-001\p3-grupo4\rac.h
+
+1685188849 c:\users\cande\downloads\p3-grupo4-20230521t142738z-001\p3-grupo4\ral.h
+
+1685322632 source:c:\users\cande\downloads\p3-grupo4-20230529t005210z-001\p3-grupo4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	"RS.h"
+	"RAC.h"
+	"RAL.h"
+	"vehiculo.h"
+
+1685323816 c:\users\cande\downloads\p3-grupo4-20230529t005210z-001\p3-grupo4\rs.h
+	"vehiculo.h"
+
+1684665018 c:\users\cande\downloads\p3-grupo4-20230529t005210z-001\p3-grupo4\vehiculo.h
+
+1685326327 c:\users\cande\downloads\p3-grupo4-20230529t005210z-001\p3-grupo4\rac.h
+
+1685329516 c:\users\cande\downloads\p3-grupo4-20230529t005210z-001\p3-grupo4\ral.h
+
+1685344287 source:e:\users\agustina\downloads\2805\p3-grupo4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	"RS.h"
+	"RAC.h"
+	"RAL.h"
+	"vehiculo.h"
+
+1685344469 e:\users\agustina\downloads\2805\p3-grupo4\rs.h
+	"vehiculo.h"
+
+1684650618 e:\users\agustina\downloads\2805\p3-grupo4\vehiculo.h
+
+1685344469 e:\users\agustina\downloads\2805\p3-grupo4\rac.h
+
+1685344469 e:\users\agustina\downloads\2805\p3-grupo4\ral.h
+
+1686057513 source:e:\users\agustina\desktop\p3-grupo4\p3-grupo4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	"RS.h"
+	"RAC.h"
+	"RAL.h"
+	"vehiculo.h"
+
+1686057674 e:\users\agustina\desktop\p3-grupo4\p3-grupo4\rs.h
+	"vehiculo.h"
+
+1684650618 e:\users\agustina\desktop\p3-grupo4\p3-grupo4\vehiculo.h
+
+1685344469 e:\users\agustina\desktop\p3-grupo4\p3-grupo4\rac.h
+
+1686057513 e:\users\agustina\desktop\p3-grupo4\p3-grupo4\ral.h
+
+1686151726 source:c:\users\cande\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	"RS.h"
+	"RAC.h"
+	"RAL.h"
+	"vehiculo.h"
+
+1686232306 c:\users\cande\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\rs.h
+	"vehiculo.h"
+
+1686148350 c:\users\cande\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\vehiculo.h
+
+1686267759 c:\users\cande\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\rac.h
+
+1686268160 c:\users\cande\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\ral.h
+
+1686137326 source:e:\users\agustina\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	"RS.h"
+	"RAC.h"
+	"RAL.h"
+	"vehiculo.h"
+
+1686278980 e:\users\agustina\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\rs.h
+	"vehiculo.h"
+
+1686133950 e:\users\agustina\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\vehiculo.h
+
+1686277547 e:\users\agustina\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\rac.h
+
+1686278664 e:\users\agustina\downloads\p3-grupo4-20230607t142951z-001\p3-grupo4\p3-grupo4\ral.h
+
+1686280283 source:c:\users\cande\downloads\p3-grupo4-20230609t025612z-001\p3-grupo4\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	"RS.h"
+	"RAC.h"
+	"RAL.h"
+	"vehiculo.h"
+
+1687957993 c:\users\cande\downloads\p3-grupo4-20230609t025612z-001\p3-grupo4\rs.h
+	"vehiculo.h"
+
+1686279416 c:\users\cande\downloads\p3-grupo4-20230609t025612z-001\p3-grupo4\vehiculo.h
+
+1687958015 c:\users\cande\downloads\p3-grupo4-20230609t025612z-001\p3-grupo4\rac.h
+
+1687958029 c:\users\cande\downloads\p3-grupo4-20230609t025612z-001\p3-grupo4\ral.h
+
